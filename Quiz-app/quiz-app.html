@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz APP</title>
+    <link rel="stylesheet" href="quiz-app.css">
+</head>
+
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navigation-bar">
+        <h1>QUIZ <span class="clash">/</span> DECK</h1>
+    </nav>
+
+    <!-- INTRODUCTION SESCTION -->
+    <div class="intro-hero-container ">
+        <div class="intro-cotainer ">
+            <p class="ques-shuffle">10 QUESTION . SHUFFLED ROUND</p>
+            <h1 class="asking">How much do you <br>actually know?</h1>
+            <p class="intro-para">A quick sweep across science, history, geography and pop <br> culture. Ten questions,
+                fifteen seconds each, no second <br> guesses.</p>
+            <button class="start-quiz">Start the round →</button>
+
+            <div class="score-intro">
+                <div class="best-score">
+                    <p class="score-round">BEST SCORE</p>
+                    <h1 class="score-round-no"><span class="best-score-value">0</span> / 10</h1>
+                </div>
+                <div class="round-played">
+                    <p class="score-round">ROUND PLAY</p>
+                    <h1 class="score-round-no number0fRound">0</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUIZ GENERATOR -->
+
+    <div class="quiz-generator-section hidden">
+
+
+        <div class="quiz-generator">
+            <div class="counting-number-timer">
+                <div class="counting-number">
+                    <span>Q <span class="counting-question">1</span></span>
+                    <span> / </span>
+                    <span> 10 </span>
+                </div>
+
+                <div class="timer">
+                    <span class="countDownTimer">15</span>
+                </div>
+
+            </div>
+
+
+            <div class="score-streak">
+                <span>SCORE <span class="score-counting"> 0</span></span>
+                <!-- <span>STREAK <span class="streak-counting"> 0</span></span> -->
+            </div>
+
+            <div class="question">
+                <h1>WHO WROTE THE HARRY POTTER BOOK SERIES</h1>
+            </div>
+
+            <ul class="answers">
+                <!-- <li>Georage R.R Martin</li>
+                <li>Roald Dahi</li>
+                <li>J.K Rowling</li>
+                <li>J.R.R Tolkein</li> -->
+            </ul>
+
+
+
+
+
+
+        </div>
+    </div>
+
+    <!-- RESULT SECTION -->
+
+    <div class="result-section-container hidden">
+        <div class="result-section">
+            <p class="intro">NEW BEST SCORE</p>
+            <P class="round-complete">ROUND COMPLETE</P>
+            <div class="score-detail">
+                <h1 class="correct-answers result">2
+                    <h1>/</h1>
+                    <h1>10</h1>
+                </h1>
+            </div>
+
+            <div class="buttons">
+                <button class="play-agian-btn">Play again</button>
+                <button class="go-home-btn">Back home</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="quiz-app.js"></script>
+</body>
+
+</html>

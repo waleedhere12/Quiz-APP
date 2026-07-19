@@ -1,0 +1,19 @@
+root{
+  --bg:#14171f;
+  --surface:#1c212b;
+  --surface-alt:#232a37;
+  --text:#f3f1ea;
+  --text-dim:#9aa3b2;
+  --accent:#ffb648;
+  --accent-soft:#ffd68a;
+  --accent-ink:#3a2a08;
+  --correct:#6ee7b7;
+  --correct-ink:#0b2f22;
+  --wrong:#fb7c7c;
+  --wrong-ink:#3a0d0d;
+  --border:rgba(255,255,255,0.09);
+  --shadow:0 20px 50px -20px rgba(0,0,0,0.55);
+  --radius-lg:26px;
+  --radius-md:16px;
+  --radius-sm:10px;
+}
